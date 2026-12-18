@@ -30,6 +30,6 @@ I also wrote tests for this. The tests covers creating, editing, deleting and re
 php artisan test
 ```
 
-Here's a screenshot of the tests passing on my end:
+The tests' screenshot from my end: 
 
 ![Tests passing](screenshots/tests.png)
