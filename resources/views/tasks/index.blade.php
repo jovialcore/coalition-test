@@ -36,7 +36,7 @@
             <p class="error">{{ $message }}</p>
         @enderror
 
-        <ul id="task-list" class="task-list" data-reorder-url="{{ route('tasks.reorder') }}" data-project="{{ $project->id }}">
+        <ul id="task-list" class="task-list" data-reorder-url="{{ route('api.tasks.reorder') }}" data-project="{{ $project->id }}">
             @forelse ($tasks as $task)
                 <li class="task" data-id="{{ $task->id }}">
                     <span class="priority">{{ $task->priority }}</span>

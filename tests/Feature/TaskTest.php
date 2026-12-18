@@ -75,7 +75,7 @@ class TaskTest extends TestCase
         $project = Project::factory()->create();
         [$first, $second, $third] = Task::factory()->for($project)->count(3)->create();
 
-        $this->patch(route('tasks.reorder'), [
+        $this->patchJson(route('api.tasks.reorder'), [
             'project_id' => $project->id,
             'tasks' => [$third->id, $first->id, $second->id],
         ])->assertNoContent();
@@ -90,7 +90,7 @@ class TaskTest extends TestCase
         $project = Project::factory()->create();
         $task = Task::factory()->create();
 
-        $this->patchJson(route('tasks.reorder'), [
+        $this->patchJson(route('api.tasks.reorder'), [
             'project_id' => $project->id,
             'tasks' => [$task->id],
         ])->assertJsonValidationErrors('tasks.0');

@@ -10,7 +10,6 @@ $(function () {
             $.ajax({
                 url: $list.data('reorder-url'),
                 method: 'PATCH',
-                headers: { 'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content') },
                 data: {
                     project_id: $list.data('project'),
                     tasks: $list.sortable('toArray', { attribute: 'data-id' }),
