@@ -24,7 +24,7 @@ The frontend is built with Blade templates and plain CSS. For the drag and drop,
 
 ## Tests
 
-I also wrote tests for this. They cover creating, editing, deleting and reordering tasks, plus creating projects. You can run them with:
+I also wrote tests for this. The tests covers creating, editing, deleting and reordering tasks, plus creating projects.
 
 ```bash
 php artisan test
